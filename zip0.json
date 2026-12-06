@@ -1,1 +1,18 @@
-{"lives":[],"parses":[],"sites":[{"api":"https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js","changeable":0,"ext":"https://gh-proxy.com/https://raw.githubusercontent.com/Seihei0225/tvbox-wallpaper/main/zip0.js","key":"zip0","name":"ZIP0┃聚合","quickSearch":1,"searchable":1,"type":3}],"spider":"https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847","wallpaper":"https://wallpaper-1tg.pages.dev/"}
+{
+  "lives": [],
+  "parses": [],
+  "sites": [
+    {
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "changeable": 0,
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Seihei0225/tvbox-wallpaper/main/zip0.js",
+      "key": "zip0",
+      "name": "ZIP0┃聚合",
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3
+    }
+  ],
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/fan.txt;md5;a9d8ba6bf7504911dd5f7ad01f4efad8",
+  "wallpaper": "https://wallpaper-1tg.pages.dev/"
+}
