@@ -3,15 +3,14 @@
   "parses": [],
   "sites": [
     {
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
       "changeable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Seihei0225/tvbox-wallpaper/main/zip0.js",
+      "ext": "https://raw.githubusercontent.com/Seihei0225/tvbox-wallpaper/main/zip0.js",
       "key": "zip0",
       "name": "ZIP0┃聚合",
       "quickSearch": 1,
       "searchable": 1,
       "type": 3
     }
-  ],
-  "wallpaper": "https://wallpaper-1tg.pages.dev/"
+  ]
 }
